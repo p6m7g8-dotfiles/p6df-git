@@ -1,4 +1,5 @@
 # shellcheck shell=bash
+# Summary: Defines short git aliases that map to the p6_git_cli and p6_git_util functions for git.
 ######################################################################
 #<
 #
