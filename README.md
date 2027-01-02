@@ -18,7 +18,7 @@
 
 ## Summary
 
-TODO: Add a short summary of this module.
+Defines short git aliases that map to the p6_git_cli and p6_git_util functions for git.
 
 ## Contributing
 
